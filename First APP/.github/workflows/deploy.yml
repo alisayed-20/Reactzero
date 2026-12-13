@@ -1,5 +1,5 @@
 
-name: Build dist file after each push on main branch
+name: Build dist file after each push on main branch a
 
 on:
   push:
